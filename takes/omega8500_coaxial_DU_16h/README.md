@@ -4,7 +4,7 @@ Example take, recorded by the corpus maintainer on the watch lent for co-axial t
 
 - **Where it came from:** recorded with the desktop app (timegrapher-app 1.1.0) on the C-Media USB pickup, from 2026-11-28 08:52:38Z to 2026-11-29 00:46:01Z (57,201.340 s of audio). The app's watch record puts the last full wind 12.5 h before the start (`wind_h = 12.5`), so the take ends about 28 h after winding. Where on the bench it sat is not recorded, so treat "dial up" as the pickup's own position, which may not be level (see the corpus README).
 - **The files:** 191 files, `take_part01-001.flac` to `-191.flac`, the app's `audio-001.flac` to `audio-191.flac` byte for byte (`raw/file_map.txt`; SHA-256 in `corpus.json`), 48 kHz, 16-bit mono, with no tags. Files 001 to 012 are 3,600 s each; files 013 to 191 run from 241 frames to 3,254 s, because the app began a new file at each capture loss (below). Together they hold 2,745,664,318 frames, which is also the last frame count in `clock.csv`. Each decodes without error.
-- `raw/app_session.json` and `raw/app_session.toml.txt` are the app's own session files, unchanged (the toml renamed so `regress` does not read `raw/` as a session). `clock.csv` is the app's clock log, unchanged (6,025 rows, about one a second). The app's `result` block is its last live reading (a 10 s span, co-axial estimate, lift 38°); it is not a checked reading.
+- `raw/app_session.json` and `raw/app_session.toml.txt` are the app's own session files, unchanged (the toml renamed so `regress` does not read `raw/` as a session). `clock.csv` is the app's clock log, unchanged (6,025 rows, about one every 10 s). The app's `result` block is its last live reading (a 10 s span, co-axial estimate, lift 38°); it is not a checked reading.
 - **Lift angle:** 38°, from the timegrapher calibre table's Omega 8500 row (`lift_known = true`). Any amplitude read from this take is a co-axial estimate (beta).
 - **Escapement:** `session.toml` says `escapement = "co-axial"` and names the calibre, which the table also marks co-axial. On a co-axial, beat error comes from the unlock only.
 - **Tier:** example, as a long take: `fetch.py` leaves it out unless named, and `regress --smoke` does not read it.
@@ -13,7 +13,7 @@ Example take, recorded by the corpus maintainer on the watch lent for co-axial t
 
 ## Capture losses from take time 12:00 (timegrapher#2605)
 
-The first 12 hours are clean: after taking out the sound card's steady clock rate (−10.8 ppm against system time), the audio stays within 3 ms of `clock.csv`. From take time 12:00 (20:52Z) to the end, the workstation was also running CI builds and tests, and the capture lost short runs of audio, mostly single 10 ms buffers (122 of the 180 steps in `clock.csv` are 10 ms, the rest 20 to 50 ms). Each loss made the app start a new file, which is why files 014 to 191 are short.
+The first 12 hours are clean: after taking out the sound card's steady clock rate (−10.8 ppm against system time), the audio stays within 3 ms of `clock.csv`. From take time 12:00 (20:52Z) to the end, the workstation was also running CI builds and tests, and the capture lost short runs of audio, mostly single 10 ms buffers (122 of the 178 steps in `clock.csv` are 10 ms, the rest 20 to 50 ms). Each loss made the app start a new file, which is why files 014 to 191 are short.
 
 | Take time | UTC (28 Nov) | Audio lost |
 | --- | --- | --- |
