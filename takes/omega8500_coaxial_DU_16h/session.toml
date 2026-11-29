@@ -1,0 +1,13 @@
+watch = "Omega Seamaster (co-axial, automatic)"
+calibre = "Omega 8500"
+escapement = "co-axial"
+bph = 25200
+lift = 38
+lift_known = true
+notes = "Dial up, 15 h 53 min in 191 files, recorded with the desktop app 1.1.0 (48 kHz S16 mono), 12.5 h after full wind at the start. Co-axial escapement; lift 38 deg from the timegrapher calibre table (beta). Example take: no reference figures. From take time 12:00 to the end, capture lost about 2.6 s in 10 ms buffers under CPU load; the app's 178 breaks all say gap_s = 0 (timegrapher#2605), so clock.csv is the ground truth."
+
+[[recording]]
+file = "."
+position = "DU"
+wind_h = 12.5
+clock = "clock.csv"

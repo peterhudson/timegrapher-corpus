@@ -1,0 +1,2572 @@
+{
+  "watch": "Omega Seamaster",
+  "position": "DU",
+  "lift_deg": 38.0,
+  "bph": 25200,
+  "device": "USB PnP Sound Device, USB Audio",
+  "sample_rate": 48000,
+  "bits": 16,
+  "software": "timegrapher-app 1.1.0",
+  "calibre": "Omega 8500",
+  "first_position": "DU",
+  "started_utc": "2026-11-28T08:52:38.387Z",
+  "ended_utc": "2026-11-29T00:46:01.732Z",
+  "duration_s": 57201.33995833333,
+  "segments": [
+    "audio-001.flac",
+    "audio-002.flac",
+    "audio-003.flac",
+    "audio-004.flac",
+    "audio-005.flac",
+    "audio-006.flac",
+    "audio-007.flac",
+    "audio-008.flac",
+    "audio-009.flac",
+    "audio-010.flac",
+    "audio-011.flac",
+    "audio-012.flac",
+    "audio-013.flac",
+    "audio-014.flac",
+    "audio-015.flac",
+    "audio-016.flac",
+    "audio-017.flac",
+    "audio-018.flac",
+    "audio-019.flac",
+    "audio-020.flac",
+    "audio-021.flac",
+    "audio-022.flac",
+    "audio-023.flac",
+    "audio-024.flac",
+    "audio-025.flac",
+    "audio-026.flac",
+    "audio-027.flac",
+    "audio-028.flac",
+    "audio-029.flac",
+    "audio-030.flac",
+    "audio-031.flac",
+    "audio-032.flac",
+    "audio-033.flac",
+    "audio-034.flac",
+    "audio-035.flac",
+    "audio-036.flac",
+    "audio-037.flac",
+    "audio-038.flac",
+    "audio-039.flac",
+    "audio-040.flac",
+    "audio-041.flac",
+    "audio-042.flac",
+    "audio-043.flac",
+    "audio-044.flac",
+    "audio-045.flac",
+    "audio-046.flac",
+    "audio-047.flac",
+    "audio-048.flac",
+    "audio-049.flac",
+    "audio-050.flac",
+    "audio-051.flac",
+    "audio-052.flac",
+    "audio-053.flac",
+    "audio-054.flac",
+    "audio-055.flac",
+    "audio-056.flac",
+    "audio-057.flac",
+    "audio-058.flac",
+    "audio-059.flac",
+    "audio-060.flac",
+    "audio-061.flac",
+    "audio-062.flac",
+    "audio-063.flac",
+    "audio-064.flac",
+    "audio-065.flac",
+    "audio-066.flac",
+    "audio-067.flac",
+    "audio-068.flac",
+    "audio-069.flac",
+    "audio-070.flac",
+    "audio-071.flac",
+    "audio-072.flac",
+    "audio-073.flac",
+    "audio-074.flac",
+    "audio-075.flac",
+    "audio-076.flac",
+    "audio-077.flac",
+    "audio-078.flac",
+    "audio-079.flac",
+    "audio-080.flac",
+    "audio-081.flac",
+    "audio-082.flac",
+    "audio-083.flac",
+    "audio-084.flac",
+    "audio-085.flac",
+    "audio-086.flac",
+    "audio-087.flac",
+    "audio-088.flac",
+    "audio-089.flac",
+    "audio-090.flac",
+    "audio-091.flac",
+    "audio-092.flac",
+    "audio-093.flac",
+    "audio-094.flac",
+    "audio-095.flac",
+    "audio-096.flac",
+    "audio-097.flac",
+    "audio-098.flac",
+    "audio-099.flac",
+    "audio-100.flac",
+    "audio-101.flac",
+    "audio-102.flac",
+    "audio-103.flac",
+    "audio-104.flac",
+    "audio-105.flac",
+    "audio-106.flac",
+    "audio-107.flac",
+    "audio-108.flac",
+    "audio-109.flac",
+    "audio-110.flac",
+    "audio-111.flac",
+    "audio-112.flac",
+    "audio-113.flac",
+    "audio-114.flac",
+    "audio-115.flac",
+    "audio-116.flac",
+    "audio-117.flac",
+    "audio-118.flac",
+    "audio-119.flac",
+    "audio-120.flac",
+    "audio-121.flac",
+    "audio-122.flac",
+    "audio-123.flac",
+    "audio-124.flac",
+    "audio-125.flac",
+    "audio-126.flac",
+    "audio-127.flac",
+    "audio-128.flac",
+    "audio-129.flac",
+    "audio-130.flac",
+    "audio-131.flac",
+    "audio-132.flac",
+    "audio-133.flac",
+    "audio-134.flac",
+    "audio-135.flac",
+    "audio-136.flac",
+    "audio-137.flac",
+    "audio-138.flac",
+    "audio-139.flac",
+    "audio-140.flac",
+    "audio-141.flac",
+    "audio-142.flac",
+    "audio-143.flac",
+    "audio-144.flac",
+    "audio-145.flac",
+    "audio-146.flac",
+    "audio-147.flac",
+    "audio-148.flac",
+    "audio-149.flac",
+    "audio-150.flac",
+    "audio-151.flac",
+    "audio-152.flac",
+    "audio-153.flac",
+    "audio-154.flac",
+    "audio-155.flac",
+    "audio-156.flac",
+    "audio-157.flac",
+    "audio-158.flac",
+    "audio-159.flac",
+    "audio-160.flac",
+    "audio-161.flac",
+    "audio-162.flac",
+    "audio-163.flac",
+    "audio-164.flac",
+    "audio-165.flac",
+    "audio-166.flac",
+    "audio-167.flac",
+    "audio-168.flac",
+    "audio-169.flac",
+    "audio-170.flac",
+    "audio-171.flac",
+    "audio-172.flac",
+    "audio-173.flac",
+    "audio-174.flac",
+    "audio-175.flac",
+    "audio-176.flac",
+    "audio-177.flac",
+    "audio-178.flac",
+    "audio-179.flac",
+    "audio-180.flac",
+    "audio-181.flac",
+    "audio-182.flac",
+    "audio-183.flac",
+    "audio-184.flac",
+    "audio-185.flac",
+    "audio-186.flac",
+    "audio-187.flac",
+    "audio-188.flac",
+    "audio-189.flac",
+    "audio-190.flac",
+    "audio-191.flac"
+  ],
+  "notes": [
+    {
+      "audio_s": 43213.22297916667,
+      "utc": "2026-11-28T20:52:51.311Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44354.845,
+      "utc": "2026-11-28T21:11:52.953Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44360.0114375,
+      "utc": "2026-11-28T21:11:57.968Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44360.04658333334,
+      "utc": "2026-11-28T21:11:58.022Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44379.96925,
+      "utc": "2026-11-28T21:12:18.122Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44390.0460625,
+      "utc": "2026-11-28T21:12:28.390Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44724.4034375,
+      "utc": "2026-11-28T21:18:02.446Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44724.74485416667,
+      "utc": "2026-11-28T21:18:02.871Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44724.749875,
+      "utc": "2026-11-28T21:18:02.894Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44785.17058333333,
+      "utc": "2026-11-28T21:19:03.774Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44785.59735416667,
+      "utc": "2026-11-28T21:19:03.817Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44785.602375,
+      "utc": "2026-11-28T21:19:03.839Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44785.70279166667,
+      "utc": "2026-11-28T21:19:03.853Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44785.7078125,
+      "utc": "2026-11-28T21:19:03.869Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44785.843375,
+      "utc": "2026-11-28T21:19:04.090Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44785.988979166665,
+      "utc": "2026-11-28T21:19:04.257Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44786.124541666664,
+      "utc": "2026-11-28T21:19:04.865Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44786.13458333333,
+      "utc": "2026-11-28T21:19:04.879Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44786.24504166667,
+      "utc": "2026-11-28T21:19:04.898Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44786.591479166666,
+      "utc": "2026-11-28T21:19:04.914Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44845.184604166665,
+      "utc": "2026-11-28T21:20:03.945Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 44845.310125,
+      "utc": "2026-11-28T21:20:03.970Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45147.7801875,
+      "utc": "2026-11-28T21:25:06.285Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45148.02620833334,
+      "utc": "2026-11-28T21:25:06.511Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45207.352375,
+      "utc": "2026-11-28T21:26:06.228Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45207.76910416667,
+      "utc": "2026-11-28T21:26:06.257Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45207.77914583333,
+      "utc": "2026-11-28T21:26:06.284Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45267.652583333336,
+      "utc": "2026-11-28T21:27:06.398Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45268.149645833335,
+      "utc": "2026-11-28T21:27:06.635Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45268.69691666667,
+      "utc": "2026-11-28T21:27:07.494Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45268.89775,
+      "utc": "2026-11-28T21:27:07.505Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45388.830395833334,
+      "utc": "2026-11-28T21:29:07.656Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45388.8555,
+      "utc": "2026-11-28T21:29:07.667Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 45389.056333333334,
+      "utc": "2026-11-28T21:29:07.680Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46052.21804166667,
+      "utc": "2026-11-28T21:40:10.753Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46052.2230625,
+      "utc": "2026-11-28T21:40:10.777Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46066.94414583333,
+      "utc": "2026-11-28T21:40:25.621Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46293.9159375,
+      "utc": "2026-11-28T21:44:12.665Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46293.97116666667,
+      "utc": "2026-11-28T21:44:12.699Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46475.22827083334,
+      "utc": "2026-11-28T21:47:14.307Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46475.27345833334,
+      "utc": "2026-11-28T21:47:14.334Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46475.614875,
+      "utc": "2026-11-28T21:47:14.365Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46475.6901875,
+      "utc": "2026-11-28T21:47:14.374Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46475.926166666664,
+      "utc": "2026-11-28T21:47:14.789Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46656.8318125,
+      "utc": "2026-11-28T21:50:16.196Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46656.836833333335,
+      "utc": "2026-11-28T21:50:16.220Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46657.39916666667,
+      "utc": "2026-11-28T21:50:16.239Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46657.5246875,
+      "utc": "2026-11-28T21:50:16.460Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46657.56485416667,
+      "utc": "2026-11-28T21:50:16.476Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46670.619020833336,
+      "utc": "2026-11-28T21:50:29.438Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46717.483479166665,
+      "utc": "2026-11-28T21:51:16.729Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46718.01066666667,
+      "utc": "2026-11-28T21:51:16.956Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46718.085979166666,
+      "utc": "2026-11-28T21:51:16.971Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 46718.14622916667,
+      "utc": "2026-11-28T21:51:16.983Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48129.64808333333,
+      "utc": "2026-11-28T22:14:48.613Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48218.958666666666,
+      "utc": "2026-11-28T22:16:17.943Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48219.797145833334,
+      "utc": "2026-11-28T22:16:18.656Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48226.299125,
+      "utc": "2026-11-28T22:16:25.265Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48226.82129166667,
+      "utc": "2026-11-28T22:16:26.269Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48227.25810416666,
+      "utc": "2026-11-28T22:16:26.309Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48227.263125,
+      "utc": "2026-11-28T22:16:26.324Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48286.433645833335,
+      "utc": "2026-11-28T22:17:25.609Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 48286.488875,
+      "utc": "2026-11-28T22:17:25.633Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51540.26,
+      "utc": "2026-11-28T23:11:39.236Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51541.60558333333,
+      "utc": "2026-11-28T23:11:40.619Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51546.857375,
+      "utc": "2026-11-28T23:11:45.913Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51547.38958333333,
+      "utc": "2026-11-28T23:11:46.363Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51562.341625,
+      "utc": "2026-11-28T23:12:01.419Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51562.8386875,
+      "utc": "2026-11-28T23:12:01.864Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51572.318020833336,
+      "utc": "2026-11-28T23:12:11.369Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51600.1033125,
+      "utc": "2026-11-28T23:12:39.266Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51660.037,
+      "utc": "2026-11-28T23:13:39.526Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51661.211875,
+      "utc": "2026-11-28T23:13:40.578Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51661.6035,
+      "utc": "2026-11-28T23:13:40.747Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51661.69889583333,
+      "utc": "2026-11-28T23:13:40.758Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51704.782666666666,
+      "utc": "2026-11-28T23:14:23.865Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51710.06960416667,
+      "utc": "2026-11-28T23:14:29.252Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51782.1035,
+      "utc": "2026-11-28T23:15:41.555Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51782.10852083333,
+      "utc": "2026-11-28T23:15:41.584Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51847.193583333334,
+      "utc": "2026-11-28T23:16:46.351Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51847.28395833333,
+      "utc": "2026-11-28T23:16:46.394Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51886.165291666664,
+      "utc": "2026-11-28T23:17:25.729Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51904.380875,
+      "utc": "2026-11-28T23:17:43.592Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51905.00345833333,
+      "utc": "2026-11-28T23:17:45.109Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51905.1791875,
+      "utc": "2026-11-28T23:17:45.122Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51942.59945833333,
+      "utc": "2026-11-28T23:18:21.964Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51944.9140625,
+      "utc": "2026-11-28T23:18:24.471Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51956.42683333333,
+      "utc": "2026-11-28T23:18:35.810Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51980.079979166665,
+      "utc": "2026-11-28T23:18:59.341Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 51988.068125,
+      "utc": "2026-11-28T23:19:07.514Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 52008.553125,
+      "utc": "2026-11-28T23:19:28.091Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 52017.229125,
+      "utc": "2026-11-28T23:19:36.514Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 52024.619791666664,
+      "utc": "2026-11-28T23:19:43.965Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 52057.727166666664,
+      "utc": "2026-11-28T23:20:17.150Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 52068.165479166666,
+      "utc": "2026-11-28T23:20:27.612Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 52878.34722916667,
+      "utc": "2026-11-28T23:33:57.656Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 52880.722083333334,
+      "utc": "2026-11-28T23:34:00.078Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 53113.58833333333,
+      "utc": "2026-11-28T23:37:53.006Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 53123.72539583333,
+      "utc": "2026-11-28T23:38:03.147Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 53135.3034375,
+      "utc": "2026-11-28T23:38:14.632Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54829.669,
+      "utc": "2026-11-29T00:06:29.164Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54890.42610416667,
+      "utc": "2026-11-29T00:07:29.768Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54890.5365625,
+      "utc": "2026-11-29T00:07:29.995Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54890.611875,
+      "utc": "2026-11-29T00:07:30.008Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54890.91814583333,
+      "utc": "2026-11-29T00:07:30.422Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54890.9281875,
+      "utc": "2026-11-29T00:07:30.433Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54891.033625,
+      "utc": "2026-11-29T00:07:30.449Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 54911.76464583333,
+      "utc": "2026-11-29T00:07:51.291Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55010.40895833333,
+      "utc": "2026-11-29T00:09:29.957Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55190.78239583333,
+      "utc": "2026-11-29T00:12:30.332Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55191.0635625,
+      "utc": "2026-11-29T00:12:30.555Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55216.84554166667,
+      "utc": "2026-11-29T00:12:56.378Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55228.443666666666,
+      "utc": "2026-11-29T00:13:07.928Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55251.45414583333,
+      "utc": "2026-11-29T00:13:31.061Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55264.001208333335,
+      "utc": "2026-11-29T00:13:43.567Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55310.795375,
+      "utc": "2026-11-29T00:14:30.470Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55311.0213125,
+      "utc": "2026-11-29T00:14:30.697Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55311.08658333333,
+      "utc": "2026-11-29T00:14:30.711Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55311.2020625,
+      "utc": "2026-11-29T00:14:30.730Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55311.4731875,
+      "utc": "2026-11-29T00:14:31.134Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55311.55352083333,
+      "utc": "2026-11-29T00:14:31.146Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55312.1359375,
+      "utc": "2026-11-29T00:14:31.743Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55325.50139583334,
+      "utc": "2026-11-29T00:14:45.315Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55372.215229166664,
+      "utc": "2026-11-29T00:15:31.945Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55418.763375,
+      "utc": "2026-11-29T00:16:18.400Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55431.8526875,
+      "utc": "2026-11-29T00:16:31.550Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55432.31460416667,
+      "utc": "2026-11-29T00:16:32.174Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55492.57464583333,
+      "utc": "2026-11-29T00:17:32.439Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55492.86083333333,
+      "utc": "2026-11-29T00:17:32.651Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55493.3980625,
+      "utc": "2026-11-29T00:17:33.281Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55612.48720833333,
+      "utc": "2026-11-29T00:19:32.230Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55612.82360416667,
+      "utc": "2026-11-29T00:19:32.575Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55612.89389583333,
+      "utc": "2026-11-29T00:19:32.800Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55732.3495625,
+      "utc": "2026-11-29T00:21:32.310Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55737.21475,
+      "utc": "2026-11-29T00:21:37.133Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55775.332916666666,
+      "utc": "2026-11-29T00:22:15.305Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55793.518375,
+      "utc": "2026-11-29T00:22:33.458Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55794.09075,
+      "utc": "2026-11-29T00:22:33.968Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55796.20452083334,
+      "utc": "2026-11-29T00:22:36.189Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55797.2689375,
+      "utc": "2026-11-29T00:22:37.267Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55805.237,
+      "utc": "2026-11-29T00:22:45.167Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55909.825979166664,
+      "utc": "2026-11-29T00:24:29.723Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55912.753125,
+      "utc": "2026-11-29T00:24:32.754Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55912.83847916667,
+      "utc": "2026-11-29T00:24:32.778Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 55973.4399375,
+      "utc": "2026-11-29T00:25:33.508Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56030.657354166666,
+      "utc": "2026-11-29T00:26:30.605Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56129.688270833336,
+      "utc": "2026-11-29T00:28:09.655Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56213.973,
+      "utc": "2026-11-29T00:29:33.996Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56213.97802083333,
+      "utc": "2026-11-29T00:29:34.008Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56214.14370833334,
+      "utc": "2026-11-29T00:29:34.231Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56454.280125,
+      "utc": "2026-11-29T00:33:34.332Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56624.2905625,
+      "utc": "2026-11-29T00:36:24.469Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56695.762125,
+      "utc": "2026-11-29T00:37:35.897Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56695.882625,
+      "utc": "2026-11-29T00:37:36.122Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56696.4399375,
+      "utc": "2026-11-29T00:37:36.541Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56756.730104166665,
+      "utc": "2026-11-29T00:38:36.970Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56812.82285416667,
+      "utc": "2026-11-29T00:39:32.942Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56816.141625,
+      "utc": "2026-11-29T00:39:36.254Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56816.628645833334,
+      "utc": "2026-11-29T00:39:36.878Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56877.38072916667,
+      "utc": "2026-11-29T00:40:37.595Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56910.136645833336,
+      "utc": "2026-11-29T00:41:10.322Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56914.25372916667,
+      "utc": "2026-11-29T00:41:14.569Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56914.63029166667,
+      "utc": "2026-11-29T00:41:14.811Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56936.7470625,
+      "utc": "2026-11-29T00:41:37.084Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56937.52027083333,
+      "utc": "2026-11-29T00:41:37.891Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56937.70102083333,
+      "utc": "2026-11-29T00:41:37.910Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56951.07652083333,
+      "utc": "2026-11-29T00:41:51.332Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56956.25802083333,
+      "utc": "2026-11-29T00:41:56.589Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 56969.056125,
+      "utc": "2026-11-29T00:42:09.447Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57008.1433125,
+      "utc": "2026-11-29T00:42:48.441Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57034.808958333335,
+      "utc": "2026-11-29T00:43:15.499Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57177.993083333335,
+      "utc": "2026-11-29T00:45:38.295Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57178.44997916667,
+      "utc": "2026-11-29T00:45:39.454Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57178.58052083333,
+      "utc": "2026-11-29T00:45:39.468Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57178.71608333333,
+      "utc": "2026-11-29T00:45:39.488Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57178.82654166667,
+      "utc": "2026-11-29T00:45:39.512Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57179.268375,
+      "utc": "2026-11-29T00:45:39.667Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57181.0909375,
+      "utc": "2026-11-29T00:45:41.504Z",
+      "text": "paused"
+    },
+    {
+      "audio_s": 57201.33995833333,
+      "utc": "2026-11-29T00:46:01.719Z",
+      "text": "paused"
+    }
+  ],
+  "breaks": [
+    {
+      "audio_s": 43213.22297916667,
+      "frame": 2074234703,
+      "segment": "audio-014.flac",
+      "utc": "2026-11-28T20:52:51.155Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44354.845,
+      "frame": 2129032560,
+      "segment": "audio-015.flac",
+      "utc": "2026-11-28T21:11:52.775Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44360.0114375,
+      "frame": 2129280549,
+      "segment": "audio-016.flac",
+      "utc": "2026-11-28T21:11:57.952Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44360.04658333334,
+      "frame": 2129282236,
+      "segment": "audio-017.flac",
+      "utc": "2026-11-28T21:11:58.001Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44379.96925,
+      "frame": 2130238524,
+      "segment": "audio-018.flac",
+      "utc": "2026-11-28T21:12:17.931Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44390.0460625,
+      "frame": 2130722211,
+      "segment": "audio-019.flac",
+      "utc": "2026-11-28T21:12:28.018Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44724.4034375,
+      "frame": 2146771365,
+      "segment": "audio-020.flac",
+      "utc": "2026-11-28T21:18:02.390Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44724.74485416667,
+      "frame": 2146787753,
+      "segment": "audio-021.flac",
+      "utc": "2026-11-28T21:18:02.741Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44724.749875,
+      "frame": 2146787994,
+      "segment": "audio-022.flac",
+      "utc": "2026-11-28T21:18:02.785Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44785.17058333333,
+      "frame": 2149688188,
+      "segment": "audio-023.flac",
+      "utc": "2026-11-28T21:19:03.217Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44785.59735416667,
+      "frame": 2149708673,
+      "segment": "audio-024.flac",
+      "utc": "2026-11-28T21:19:03.675Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44785.602375,
+      "frame": 2149708914,
+      "segment": "audio-025.flac",
+      "utc": "2026-11-28T21:19:03.695Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44785.70279166667,
+      "frame": 2149713734,
+      "segment": "audio-026.flac",
+      "utc": "2026-11-28T21:19:03.823Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44785.7078125,
+      "frame": 2149713975,
+      "segment": "audio-027.flac",
+      "utc": "2026-11-28T21:19:03.849Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44785.843375,
+      "frame": 2149720482,
+      "segment": "audio-028.flac",
+      "utc": "2026-11-28T21:19:04.003Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44785.988979166665,
+      "frame": 2149727471,
+      "segment": "audio-029.flac",
+      "utc": "2026-11-28T21:19:04.191Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44786.124541666664,
+      "frame": 2149733978,
+      "segment": "audio-030.flac",
+      "utc": "2026-11-28T21:19:04.341Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44786.13458333333,
+      "frame": 2149734460,
+      "segment": "audio-031.flac",
+      "utc": "2026-11-28T21:19:04.363Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44786.24504166667,
+      "frame": 2149739762,
+      "segment": "audio-032.flac",
+      "utc": "2026-11-28T21:19:04.487Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44786.591479166666,
+      "frame": 2149756391,
+      "segment": "audio-033.flac",
+      "utc": "2026-11-28T21:19:04.843Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44845.184604166665,
+      "frame": 2152568861,
+      "segment": "audio-034.flac",
+      "utc": "2026-11-28T21:20:03.447Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 44845.310125,
+      "frame": 2152574886,
+      "segment": "audio-035.flac",
+      "utc": "2026-11-28T21:20:03.597Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45147.7801875,
+      "frame": 2167093449,
+      "segment": "audio-036.flac",
+      "utc": "2026-11-28T21:25:06.089Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45148.02620833334,
+      "frame": 2167105258,
+      "segment": "audio-037.flac",
+      "utc": "2026-11-28T21:25:06.356Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45207.352375,
+      "frame": 2169952914,
+      "segment": "audio-038.flac",
+      "utc": "2026-11-28T21:26:05.713Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45207.76910416667,
+      "frame": 2169972917,
+      "segment": "audio-039.flac",
+      "utc": "2026-11-28T21:26:06.159Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45207.77914583333,
+      "frame": 2169973399,
+      "segment": "audio-040.flac",
+      "utc": "2026-11-28T21:26:06.181Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45267.652583333336,
+      "frame": 2172847324,
+      "segment": "audio-041.flac",
+      "utc": "2026-11-28T21:27:06.068Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45268.149645833335,
+      "frame": 2172871183,
+      "segment": "audio-042.flac",
+      "utc": "2026-11-28T21:27:06.575Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45268.69691666667,
+      "frame": 2172897452,
+      "segment": "audio-043.flac",
+      "utc": "2026-11-28T21:27:07.133Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45268.89775,
+      "frame": 2172907092,
+      "segment": "audio-044.flac",
+      "utc": "2026-11-28T21:27:07.357Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45388.830395833334,
+      "frame": 2178663859,
+      "segment": "audio-045.flac",
+      "utc": "2026-11-28T21:29:07.306Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45388.8555,
+      "frame": 2178665064,
+      "segment": "audio-046.flac",
+      "utc": "2026-11-28T21:29:07.343Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 45389.056333333334,
+      "frame": 2178674704,
+      "segment": "audio-047.flac",
+      "utc": "2026-11-28T21:29:07.555Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46052.21804166667,
+      "frame": 2210506466,
+      "segment": "audio-048.flac",
+      "utc": "2026-11-28T21:40:10.744Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46052.2230625,
+      "frame": 2210506707,
+      "segment": "audio-049.flac",
+      "utc": "2026-11-28T21:40:10.763Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46066.94414583333,
+      "frame": 2211213319,
+      "segment": "audio-050.flac",
+      "utc": "2026-11-28T21:40:25.492Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46293.9159375,
+      "frame": 2222107965,
+      "segment": "audio-051.flac",
+      "utc": "2026-11-28T21:44:12.486Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46293.97116666667,
+      "frame": 2222110616,
+      "segment": "audio-052.flac",
+      "utc": "2026-11-28T21:44:12.552Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46475.22827083334,
+      "frame": 2230810957,
+      "segment": "audio-053.flac",
+      "utc": "2026-11-28T21:47:13.822Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46475.27345833334,
+      "frame": 2230813126,
+      "segment": "audio-054.flac",
+      "utc": "2026-11-28T21:47:13.877Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46475.614875,
+      "frame": 2230829514,
+      "segment": "audio-055.flac",
+      "utc": "2026-11-28T21:47:14.241Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46475.6901875,
+      "frame": 2230833129,
+      "segment": "audio-056.flac",
+      "utc": "2026-11-28T21:47:14.354Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46475.926166666664,
+      "frame": 2230844456,
+      "segment": "audio-057.flac",
+      "utc": "2026-11-28T21:47:14.620Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46656.8318125,
+      "frame": 2239527927,
+      "segment": "audio-058.flac",
+      "utc": "2026-11-28T21:50:15.552Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46656.836833333335,
+      "frame": 2239528168,
+      "segment": "audio-059.flac",
+      "utc": "2026-11-28T21:50:15.566Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46657.39916666667,
+      "frame": 2239555160,
+      "segment": "audio-060.flac",
+      "utc": "2026-11-28T21:50:16.141Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46657.5246875,
+      "frame": 2239561185,
+      "segment": "audio-061.flac",
+      "utc": "2026-11-28T21:50:16.284Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46657.56485416667,
+      "frame": 2239563113,
+      "segment": "audio-062.flac",
+      "utc": "2026-11-28T21:50:16.335Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46670.619020833336,
+      "frame": 2240189713,
+      "segment": "audio-063.flac",
+      "utc": "2026-11-28T21:50:29.400Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46717.483479166665,
+      "frame": 2242439207,
+      "segment": "audio-064.flac",
+      "utc": "2026-11-28T21:51:16.275Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46718.01066666667,
+      "frame": 2242464512,
+      "segment": "audio-065.flac",
+      "utc": "2026-11-28T21:51:16.815Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46718.085979166666,
+      "frame": 2242468127,
+      "segment": "audio-066.flac",
+      "utc": "2026-11-28T21:51:16.905Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 46718.14622916667,
+      "frame": 2242471019,
+      "segment": "audio-067.flac",
+      "utc": "2026-11-28T21:51:16.974Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48129.64808333333,
+      "frame": 2310223108,
+      "segment": "audio-068.flac",
+      "utc": "2026-11-28T22:14:48.472Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48218.958666666666,
+      "frame": 2314510016,
+      "segment": "audio-069.flac",
+      "utc": "2026-11-28T22:16:17.792Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48219.797145833334,
+      "frame": 2314550263,
+      "segment": "audio-070.flac",
+      "utc": "2026-11-28T22:16:18.641Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48226.299125,
+      "frame": 2314862358,
+      "segment": "audio-071.flac",
+      "utc": "2026-11-28T22:16:25.153Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48226.82129166667,
+      "frame": 2314887422,
+      "segment": "audio-072.flac",
+      "utc": "2026-11-28T22:16:25.687Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48227.25810416666,
+      "frame": 2314908389,
+      "segment": "audio-073.flac",
+      "utc": "2026-11-28T22:16:26.149Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48227.263125,
+      "frame": 2314908630,
+      "segment": "audio-074.flac",
+      "utc": "2026-11-28T22:16:26.164Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48286.433645833335,
+      "frame": 2317748815,
+      "segment": "audio-075.flac",
+      "utc": "2026-11-28T22:17:25.344Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 48286.488875,
+      "frame": 2317751466,
+      "segment": "audio-076.flac",
+      "utc": "2026-11-28T22:17:25.412Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51540.26,
+      "frame": 2473932480,
+      "segment": "audio-077.flac",
+      "utc": "2026-11-28T23:11:39.158Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51541.60558333333,
+      "frame": 2473997068,
+      "segment": "audio-078.flac",
+      "utc": "2026-11-28T23:11:40.514Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51546.857375,
+      "frame": 2474249154,
+      "segment": "audio-079.flac",
+      "utc": "2026-11-28T23:11:45.780Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51547.38958333333,
+      "frame": 2474274700,
+      "segment": "audio-080.flac",
+      "utc": "2026-11-28T23:11:46.320Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51562.341625,
+      "frame": 2474992398,
+      "segment": "audio-081.flac",
+      "utc": "2026-11-28T23:12:01.282Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51562.8386875,
+      "frame": 2475016257,
+      "segment": "audio-082.flac",
+      "utc": "2026-11-28T23:12:01.790Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51572.318020833336,
+      "frame": 2475471265,
+      "segment": "audio-083.flac",
+      "utc": "2026-11-28T23:12:11.280Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51600.1033125,
+      "frame": 2476804959,
+      "segment": "audio-084.flac",
+      "utc": "2026-11-28T23:12:39.077Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51660.037,
+      "frame": 2479681776,
+      "segment": "audio-085.flac",
+      "utc": "2026-11-28T23:13:39.034Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51661.211875,
+      "frame": 2479738170,
+      "segment": "audio-086.flac",
+      "utc": "2026-11-28T23:13:40.222Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51661.6035,
+      "frame": 2479756968,
+      "segment": "audio-087.flac",
+      "utc": "2026-11-28T23:13:40.626Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51661.69889583333,
+      "frame": 2479761547,
+      "segment": "audio-088.flac",
+      "utc": "2026-11-28T23:13:40.733Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51704.782666666666,
+      "frame": 2481829568,
+      "segment": "audio-089.flac",
+      "utc": "2026-11-28T23:14:23.828Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51710.06960416667,
+      "frame": 2482083341,
+      "segment": "audio-090.flac",
+      "utc": "2026-11-28T23:14:29.125Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51782.1035,
+      "frame": 2485540968,
+      "segment": "audio-091.flac",
+      "utc": "2026-11-28T23:15:41.175Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51782.10852083333,
+      "frame": 2485541209,
+      "segment": "audio-092.flac",
+      "utc": "2026-11-28T23:15:41.200Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51847.193583333334,
+      "frame": 2488665292,
+      "segment": "audio-093.flac",
+      "utc": "2026-11-28T23:16:46.292Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51847.28395833333,
+      "frame": 2488669630,
+      "segment": "audio-094.flac",
+      "utc": "2026-11-28T23:16:46.393Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51886.165291666664,
+      "frame": 2490535934,
+      "segment": "audio-095.flac",
+      "utc": "2026-11-28T23:17:25.284Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51904.380875,
+      "frame": 2491410282,
+      "segment": "audio-096.flac",
+      "utc": "2026-11-28T23:17:43.519Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51905.00345833333,
+      "frame": 2491440166,
+      "segment": "audio-097.flac",
+      "utc": "2026-11-28T23:17:44.154Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51905.1791875,
+      "frame": 2491448601,
+      "segment": "audio-098.flac",
+      "utc": "2026-11-28T23:17:44.345Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51942.59945833333,
+      "frame": 2493244774,
+      "segment": "audio-099.flac",
+      "utc": "2026-11-28T23:18:21.775Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51944.9140625,
+      "frame": 2493355875,
+      "segment": "audio-100.flac",
+      "utc": "2026-11-28T23:18:24.102Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51956.42683333333,
+      "frame": 2493908488,
+      "segment": "audio-101.flac",
+      "utc": "2026-11-28T23:18:35.623Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51980.079979166665,
+      "frame": 2495043839,
+      "segment": "audio-102.flac",
+      "utc": "2026-11-28T23:18:59.286Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 51988.068125,
+      "frame": 2495427270,
+      "segment": "audio-103.flac",
+      "utc": "2026-11-28T23:19:07.285Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 52008.553125,
+      "frame": 2496410550,
+      "segment": "audio-104.flac",
+      "utc": "2026-11-28T23:19:27.780Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 52017.229125,
+      "frame": 2496826998,
+      "segment": "audio-105.flac",
+      "utc": "2026-11-28T23:19:36.466Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 52024.619791666664,
+      "frame": 2497181750,
+      "segment": "audio-106.flac",
+      "utc": "2026-11-28T23:19:43.871Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 52057.727166666664,
+      "frame": 2498770904,
+      "segment": "audio-107.flac",
+      "utc": "2026-11-28T23:20:16.986Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 52068.165479166666,
+      "frame": 2499271943,
+      "segment": "audio-108.flac",
+      "utc": "2026-11-28T23:20:27.438Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 52878.34722916667,
+      "frame": 2538160667,
+      "segment": "audio-109.flac",
+      "utc": "2026-11-28T23:33:57.621Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 52880.722083333334,
+      "frame": 2538274660,
+      "segment": "audio-110.flac",
+      "utc": "2026-11-28T23:34:00.006Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 53113.58833333333,
+      "frame": 2549452240,
+      "segment": "audio-111.flac",
+      "utc": "2026-11-28T23:37:52.881Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 53123.72539583333,
+      "frame": 2549938819,
+      "segment": "audio-112.flac",
+      "utc": "2026-11-28T23:38:03.028Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 53135.3034375,
+      "frame": 2550494565,
+      "segment": "audio-113.flac",
+      "utc": "2026-11-28T23:38:14.616Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54829.669,
+      "frame": 2631824112,
+      "segment": "audio-114.flac",
+      "utc": "2026-11-29T00:06:28.976Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54890.42610416667,
+      "frame": 2634740453,
+      "segment": "audio-115.flac",
+      "utc": "2026-11-29T00:07:29.740Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54890.5365625,
+      "frame": 2634745755,
+      "segment": "audio-116.flac",
+      "utc": "2026-11-29T00:07:29.861Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54890.611875,
+      "frame": 2634749370,
+      "segment": "audio-117.flac",
+      "utc": "2026-11-29T00:07:29.947Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54890.91814583333,
+      "frame": 2634764071,
+      "segment": "audio-118.flac",
+      "utc": "2026-11-29T00:07:30.270Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54890.9281875,
+      "frame": 2634764553,
+      "segment": "audio-119.flac",
+      "utc": "2026-11-29T00:07:30.304Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54891.033625,
+      "frame": 2634769614,
+      "segment": "audio-120.flac",
+      "utc": "2026-11-29T00:07:30.419Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 54911.76464583333,
+      "frame": 2635764703,
+      "segment": "audio-121.flac",
+      "utc": "2026-11-29T00:07:51.160Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55010.40895833333,
+      "frame": 2640499630,
+      "segment": "audio-122.flac",
+      "utc": "2026-11-29T00:09:29.821Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55190.78239583333,
+      "frame": 2649157555,
+      "segment": "audio-123.flac",
+      "utc": "2026-11-29T00:12:30.207Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55191.0635625,
+      "frame": 2649171051,
+      "segment": "audio-124.flac",
+      "utc": "2026-11-29T00:12:30.501Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55216.84554166667,
+      "frame": 2650408586,
+      "segment": "audio-125.flac",
+      "utc": "2026-11-29T00:12:56.293Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55228.443666666666,
+      "frame": 2650965296,
+      "segment": "audio-126.flac",
+      "utc": "2026-11-29T00:13:07.901Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55251.45414583333,
+      "frame": 2652069799,
+      "segment": "audio-127.flac",
+      "utc": "2026-11-29T00:13:30.926Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55264.001208333335,
+      "frame": 2652672058,
+      "segment": "audio-128.flac",
+      "utc": "2026-11-29T00:13:43.483Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55310.795375,
+      "frame": 2654918178,
+      "segment": "audio-129.flac",
+      "utc": "2026-11-29T00:14:30.288Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55311.0213125,
+      "frame": 2654929023,
+      "segment": "audio-130.flac",
+      "utc": "2026-11-29T00:14:30.526Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55311.08658333333,
+      "frame": 2654932156,
+      "segment": "audio-131.flac",
+      "utc": "2026-11-29T00:14:30.606Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55311.2020625,
+      "frame": 2654937699,
+      "segment": "audio-132.flac",
+      "utc": "2026-11-29T00:14:30.730Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55311.4731875,
+      "frame": 2654950713,
+      "segment": "audio-133.flac",
+      "utc": "2026-11-29T00:14:31.035Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55311.55352083333,
+      "frame": 2654954569,
+      "segment": "audio-134.flac",
+      "utc": "2026-11-29T00:14:31.126Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55312.1359375,
+      "frame": 2654982525,
+      "segment": "audio-135.flac",
+      "utc": "2026-11-29T00:14:31.719Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55325.50139583334,
+      "frame": 2655624067,
+      "segment": "audio-136.flac",
+      "utc": "2026-11-29T00:14:45.095Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55372.215229166664,
+      "frame": 2657866331,
+      "segment": "audio-137.flac",
+      "utc": "2026-11-29T00:15:31.843Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55418.763375,
+      "frame": 2660100642,
+      "segment": "audio-138.flac",
+      "utc": "2026-11-29T00:16:18.399Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55431.8526875,
+      "frame": 2660728929,
+      "segment": "audio-139.flac",
+      "utc": "2026-11-29T00:16:31.518Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55432.31460416667,
+      "frame": 2660751101,
+      "segment": "audio-140.flac",
+      "utc": "2026-11-29T00:16:31.990Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55492.57464583333,
+      "frame": 2663643583,
+      "segment": "audio-141.flac",
+      "utc": "2026-11-29T00:17:32.261Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55492.86083333333,
+      "frame": 2663657320,
+      "segment": "audio-142.flac",
+      "utc": "2026-11-29T00:17:32.563Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55493.3980625,
+      "frame": 2663683107,
+      "segment": "audio-143.flac",
+      "utc": "2026-11-29T00:17:33.120Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55612.48720833333,
+      "frame": 2669399386,
+      "segment": "audio-144.flac",
+      "utc": "2026-11-29T00:19:32.219Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55612.82360416667,
+      "frame": 2669415533,
+      "segment": "audio-145.flac",
+      "utc": "2026-11-29T00:19:32.568Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55612.89389583333,
+      "frame": 2669418907,
+      "segment": "audio-146.flac",
+      "utc": "2026-11-29T00:19:32.650Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55732.3495625,
+      "frame": 2675152779,
+      "segment": "audio-147.flac",
+      "utc": "2026-11-29T00:21:32.123Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55737.21475,
+      "frame": 2675386308,
+      "segment": "audio-148.flac",
+      "utc": "2026-11-29T00:21:36.997Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55775.332916666666,
+      "frame": 2677215980,
+      "segment": "audio-149.flac",
+      "utc": "2026-11-29T00:22:15.125Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55793.518375,
+      "frame": 2678088882,
+      "segment": "audio-150.flac",
+      "utc": "2026-11-29T00:22:33.343Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55794.09075,
+      "frame": 2678116356,
+      "segment": "audio-151.flac",
+      "utc": "2026-11-29T00:22:33.927Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55796.20452083334,
+      "frame": 2678217817,
+      "segment": "audio-152.flac",
+      "utc": "2026-11-29T00:22:36.051Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55797.2689375,
+      "frame": 2678268909,
+      "segment": "audio-153.flac",
+      "utc": "2026-11-29T00:22:37.128Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55805.237,
+      "frame": 2678651376,
+      "segment": "audio-154.flac",
+      "utc": "2026-11-29T00:22:45.106Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55909.825979166664,
+      "frame": 2683671647,
+      "segment": "audio-155.flac",
+      "utc": "2026-11-29T00:24:29.704Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55912.753125,
+      "frame": 2683812150,
+      "segment": "audio-156.flac",
+      "utc": "2026-11-29T00:24:32.644Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55912.83847916667,
+      "frame": 2683816247,
+      "segment": "audio-157.flac",
+      "utc": "2026-11-29T00:24:32.757Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 55973.4399375,
+      "frame": 2686725117,
+      "segment": "audio-158.flac",
+      "utc": "2026-11-29T00:25:33.369Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56030.657354166666,
+      "frame": 2689471553,
+      "segment": "audio-159.flac",
+      "utc": "2026-11-29T00:26:30.598Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56129.688270833336,
+      "frame": 2694225037,
+      "segment": "audio-160.flac",
+      "utc": "2026-11-29T00:28:09.638Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56213.973,
+      "frame": 2698270704,
+      "segment": "audio-161.flac",
+      "utc": "2026-11-29T00:29:33.932Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56213.97802083333,
+      "frame": 2698270945,
+      "segment": "audio-162.flac",
+      "utc": "2026-11-29T00:29:33.953Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56214.14370833334,
+      "frame": 2698278898,
+      "segment": "audio-163.flac",
+      "utc": "2026-11-29T00:29:34.137Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56454.280125,
+      "frame": 2709805446,
+      "segment": "audio-164.flac",
+      "utc": "2026-11-29T00:33:34.287Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56624.2905625,
+      "frame": 2717965947,
+      "segment": "audio-165.flac",
+      "utc": "2026-11-29T00:36:24.313Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56695.762125,
+      "frame": 2721396582,
+      "segment": "audio-166.flac",
+      "utc": "2026-11-29T00:37:35.811Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56695.882625,
+      "frame": 2721402366,
+      "segment": "audio-167.flac",
+      "utc": "2026-11-29T00:37:35.942Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56696.4399375,
+      "frame": 2721429117,
+      "segment": "audio-168.flac",
+      "utc": "2026-11-29T00:37:36.510Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56756.730104166665,
+      "frame": 2724323045,
+      "segment": "audio-169.flac",
+      "utc": "2026-11-29T00:38:36.812Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56812.82285416667,
+      "frame": 2727015497,
+      "segment": "audio-170.flac",
+      "utc": "2026-11-29T00:39:32.915Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56816.141625,
+      "frame": 2727174798,
+      "segment": "audio-171.flac",
+      "utc": "2026-11-29T00:39:36.249Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56816.628645833334,
+      "frame": 2727198175,
+      "segment": "audio-172.flac",
+      "utc": "2026-11-29T00:39:36.747Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56877.38072916667,
+      "frame": 2730114275,
+      "segment": "audio-173.flac",
+      "utc": "2026-11-29T00:40:37.511Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56910.136645833336,
+      "frame": 2731686559,
+      "segment": "audio-174.flac",
+      "utc": "2026-11-29T00:41:10.278Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56914.25372916667,
+      "frame": 2731884179,
+      "segment": "audio-175.flac",
+      "utc": "2026-11-29T00:41:14.406Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56914.63029166667,
+      "frame": 2731902254,
+      "segment": "audio-176.flac",
+      "utc": "2026-11-29T00:41:14.793Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56936.7470625,
+      "frame": 2732963859,
+      "segment": "audio-177.flac",
+      "utc": "2026-11-29T00:41:36.935Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56937.52027083333,
+      "frame": 2733000973,
+      "segment": "audio-178.flac",
+      "utc": "2026-11-29T00:41:37.720Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56937.70102083333,
+      "frame": 2733009649,
+      "segment": "audio-179.flac",
+      "utc": "2026-11-29T00:41:37.916Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56951.07652083333,
+      "frame": 2733651673,
+      "segment": "audio-180.flac",
+      "utc": "2026-11-29T00:41:51.312Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56956.25802083333,
+      "frame": 2733900385,
+      "segment": "audio-181.flac",
+      "utc": "2026-11-29T00:41:56.505Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 56969.056125,
+      "frame": 2734514694,
+      "segment": "audio-182.flac",
+      "utc": "2026-11-29T00:42:09.315Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57008.1433125,
+      "frame": 2736390879,
+      "segment": "audio-183.flac",
+      "utc": "2026-11-29T00:42:48.414Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57034.808958333335,
+      "frame": 2737670830,
+      "segment": "audio-184.flac",
+      "utc": "2026-11-29T00:43:15.091Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57177.993083333335,
+      "frame": 2744543668,
+      "segment": "audio-185.flac",
+      "utc": "2026-11-29T00:45:38.286Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57178.44997916667,
+      "frame": 2744565599,
+      "segment": "audio-186.flac",
+      "utc": "2026-11-29T00:45:38.755Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57178.58052083333,
+      "frame": 2744571865,
+      "segment": "audio-187.flac",
+      "utc": "2026-11-29T00:45:38.898Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57178.71608333333,
+      "frame": 2744578372,
+      "segment": "audio-188.flac",
+      "utc": "2026-11-29T00:45:39.048Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57178.82654166667,
+      "frame": 2744583674,
+      "segment": "audio-189.flac",
+      "utc": "2026-11-29T00:45:39.170Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57179.268375,
+      "frame": 2744604882,
+      "segment": "audio-190.flac",
+      "utc": "2026-11-29T00:45:39.626Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    },
+    {
+      "audio_s": 57181.0909375,
+      "frame": 2744692365,
+      "segment": "audio-191.flac",
+      "utc": "2026-11-29T00:45:41.461Z",
+      "gap_s": 0.0,
+      "device": "USB PnP Sound Device, USB Audio"
+    }
+  ],
+  "result": {
+    "amplitude_deg": 282.01565708826536,
+    "amplitude_error_deg": 1.3575671034458452,
+    "amplitude_even_deg": 252.9964005030281,
+    "amplitude_odd_deg": 310.82268359773934,
+    "beat_error_ms": null,
+    "beat_error_source": "unlock",
+    "beat_error_unlock_error_ms": 0.03042977047240053,
+    "beat_error_unlock_ms": 0.11090058750302534,
+    "beats_used": 67,
+    "bph": 25200,
+    "bph_set": null,
+    "caveats": [
+      {
+        "code": "short_span",
+        "span_s": 9.999585351333995
+      },
+      {
+        "code": "coaxial_estimate"
+      },
+      {
+        "code": "lock_template_kept"
+      },
+      {
+        "code": "coaxial_beat_error"
+      }
+    ],
+    "clipped_beats": 0,
+    "clipped_fraction": 0.0,
+    "finding_beat": false,
+    "jitter_us": 82.45565500365045,
+    "listening": null,
+    "rate_error_s_per_day": null,
+    "rate_s_per_day": 0.11599961953470483,
+    "snr": 309.8543395996094,
+    "span_s": 9.856728208476852,
+    "time_s": 57200.72521885368,
+    "timing_scatter_fraction": 0.000577189585025553,
+    "watch_heard": true,
+    "whole": true
+  }
+}
