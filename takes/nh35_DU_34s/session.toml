@@ -1,0 +1,10 @@
+watch = "Seiko NH35"
+calibre = "Seiko NH35A"
+bph = 21600
+lift = 53
+lift_known = false
+notes = "Contributed by an outside user with a bug report (timegrapher #3197). Dial up, 34.4 s, recorded with the desktop app 1.2.0 on a Weishi 1900's pickup, wired to the computer's line in while the Weishi read the same pickup. 53 deg is the lift the reporter used. On app 1.2.0 the excerpt read about 105 deg where the Weishi read 270 deg to 286 deg: a sound louder than the drop about 17 ms after each beat was taken for the drop. Smoke take: no reference figures."
+
+[[recording]]
+file = "take_part01-001.flac"
+position = "DU"

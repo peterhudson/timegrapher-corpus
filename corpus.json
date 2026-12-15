@@ -1876,6 +1876,18 @@
    ]
   },
   {
+   "id": "nh35_DU_34s",
+   "tier": "smoke",
+   "release": "nh35_DU_34s",
+   "files": [
+    {
+     "name": "take_part01-001.flac",
+     "bytes": 3578215,
+     "sha256": "2003c4fbb5daa038827e363d0b80309b81c59ca730ea6653564718a0597ac43a"
+    }
+   ]
+  },
+  {
    "id": "peacock1258_DU_15min_lowwind_newstand",
    "tier": "referenced",
    "release": "peacock1258_DU_15min_lowwind_newstand",
