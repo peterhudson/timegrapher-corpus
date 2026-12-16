@@ -1,0 +1,79 @@
+{
+  "watch": "Meteorite Daytona",
+  "position": "CR",
+  "lift_deg": 52.0,
+  "bph": 28800,
+  "device": "USB PnP Sound Device, USB Audio",
+  "sample_rate": 48000,
+  "bits": 16,
+  "software": "timegrapher-app 1.2.0",
+  "calibre": "Dandong 4130",
+  "device_id": "alsa:hw:CARD=Device_2,DEV=0",
+  "first_position": "DU",
+  "started_utc": "2026-12-16T05:19:10.686Z",
+  "ended_utc": "2026-12-16T05:26:43.123Z",
+  "duration_s": 452.4,
+  "segments": [
+    "audio-001.flac"
+  ],
+  "notes": [
+    {
+      "audio_s": 82.9,
+      "utc": "2026-12-16T05:20:33.585Z",
+      "text": "position DD"
+    },
+    {
+      "audio_s": 156.1,
+      "utc": "2026-12-16T05:21:46.857Z",
+      "text": "position CD"
+    },
+    {
+      "audio_s": 229.3,
+      "utc": "2026-12-16T05:22:59.979Z",
+      "text": "position CL"
+    },
+    {
+      "audio_s": 308.4,
+      "utc": "2026-12-16T05:24:19.104Z",
+      "text": "position CU"
+    },
+    {
+      "audio_s": 381.6,
+      "utc": "2026-12-16T05:25:32.313Z",
+      "text": "position CR"
+    },
+    {
+      "audio_s": 452.4,
+      "utc": "2026-12-16T05:26:43.079Z",
+      "text": "paused"
+    }
+  ],
+  "result": {
+    "amplitude_deg": 206.23876983719168,
+    "amplitude_error_deg": 7.0975204070870515,
+    "amplitude_even_deg": 194.00614092783877,
+    "amplitude_odd_deg": 218.80528358754216,
+    "beat_error_ms": 1.4641952265001035,
+    "beat_error_source": "unlock",
+    "beat_error_unlock_error_ms": 0.014821853403187235,
+    "beat_error_unlock_ms": 0.15651703866489308,
+    "beats_used": 94,
+    "bph": 28800,
+    "bph_set": 28800,
+    "caveats": [],
+    "clipped_beats": 0,
+    "clipped_fraction": 0.0,
+    "finding_beat": false,
+    "fit_waiting": false,
+    "jitter_us": 73.6810855931992,
+    "listening": null,
+    "rate_error_s_per_day": 0.9499821326307416,
+    "rate_s_per_day": -1.7317218230600702,
+    "snr": 84.62431335449219,
+    "span_s": 11.876891033209404,
+    "time_s": 451.9210196566679,
+    "timing_scatter_fraction": 0.0005894486847455936,
+    "watch_heard": true,
+    "whole": true
+  }
+}

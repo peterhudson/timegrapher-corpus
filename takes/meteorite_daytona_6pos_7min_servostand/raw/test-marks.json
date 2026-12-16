@@ -1,0 +1,97 @@
+{
+  "format": "timegrapher.test-marks/1",
+  "test": "positions",
+  "marks": [
+    {
+      "start_s": 0.0,
+      "end_s": 6.6,
+      "mark": "before_test"
+    },
+    {
+      "start_s": 6.6,
+      "end_s": 16.6,
+      "mark": "settling"
+    },
+    {
+      "start_s": 76.6,
+      "end_s": 82.9,
+      "mark": "not_used"
+    },
+    {
+      "start_s": 82.9,
+      "end_s": 92.9,
+      "mark": "settling"
+    },
+    {
+      "start_s": 152.9,
+      "end_s": 156.1,
+      "mark": "not_used"
+    },
+    {
+      "start_s": 156.1,
+      "end_s": 166.1,
+      "mark": "settling"
+    },
+    {
+      "start_s": 226.1,
+      "end_s": 229.3,
+      "mark": "not_used"
+    },
+    {
+      "start_s": 229.3,
+      "end_s": 239.3,
+      "mark": "settling"
+    },
+    {
+      "start_s": 299.3,
+      "end_s": 308.4,
+      "mark": "not_used"
+    },
+    {
+      "start_s": 308.4,
+      "end_s": 318.4,
+      "mark": "settling"
+    },
+    {
+      "start_s": 378.4,
+      "end_s": 381.6,
+      "mark": "not_used"
+    },
+    {
+      "start_s": 381.6,
+      "end_s": 391.6,
+      "mark": "settling"
+    },
+    {
+      "start_s": 451.6,
+      "end_s": 452.3,
+      "mark": "not_used"
+    }
+  ],
+  "measured": [
+    [
+      16.6,
+      76.6
+    ],
+    [
+      92.9,
+      152.9
+    ],
+    [
+      166.1,
+      226.1
+    ],
+    [
+      239.3,
+      299.3
+    ],
+    [
+      318.4,
+      378.4
+    ],
+    [
+      391.6,
+      451.6
+    ]
+  ]
+}

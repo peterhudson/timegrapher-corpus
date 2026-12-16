@@ -1,0 +1,73 @@
+{
+  "format": "timegrapher.positions-test/1",
+  "began_utc": "2026-12-16T05:19:10.733Z",
+  "began_unix": 1797398350.7330337,
+  "watch": "Meteorite Daytona",
+  "calibre": "Dandong 4130",
+  "bph": 28800,
+  "lift_angle_deg": 52.0,
+  "settle_s": 10.0,
+  "measure_s": 60.0,
+  "positions": [
+    {
+      "position": "DU",
+      "rate_s_per_day": 3.716774898452968,
+      "amplitude_deg": 254.40067501369606,
+      "beat_error_ms": 0.08339898765220188,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 0.36924328406719775,
+      "amplitude_se_deg": 11.549564096117745,
+      "beat_error_se_ms": 0.009395142557360856
+    },
+    {
+      "position": "DD",
+      "rate_s_per_day": 6.3601158382958545,
+      "amplitude_deg": 261.1665404421389,
+      "beat_error_ms": 0.12340202443558423,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 0.36924328406719775,
+      "amplitude_se_deg": 0.7206019963119995,
+      "beat_error_se_ms": 0.01124944006836986
+    },
+    {
+      "position": "CD",
+      "rate_s_per_day": -9.435360800829073,
+      "amplitude_deg": 204.8605375923966,
+      "beat_error_ms": 0.16823089781586242,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 0.36924328406719775,
+      "amplitude_se_deg": 0.9051567897168453,
+      "beat_error_se_ms": 0.02747965795395546
+    },
+    {
+      "position": "CL",
+      "rate_s_per_day": -10.71756925022882,
+      "amplitude_deg": 193.49125220946473,
+      "beat_error_ms": 0.48578211569181917,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 0.36924328406719775,
+      "amplitude_se_deg": 15.381486843887288,
+      "beat_error_se_ms": 0.02912732347799884
+    },
+    {
+      "position": "CU",
+      "rate_s_per_day": 0.34228569596592706,
+      "amplitude_deg": 213.4010925542824,
+      "beat_error_ms": 0.15151498790864482,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 0.36924328406719775,
+      "amplitude_se_deg": 7.530570890042896,
+      "beat_error_se_ms": 0.005982184148680134
+    },
+    {
+      "position": "CR",
+      "rate_s_per_day": 0.422307609752437,
+      "amplitude_deg": 209.0803039100865,
+      "beat_error_ms": 0.16840257935104863,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 0.36924328406719775,
+      "amplitude_se_deg": 7.685252098214216,
+      "beat_error_se_ms": 0.006874189073388162
+    }
+  ]
+}

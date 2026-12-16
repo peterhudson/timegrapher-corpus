@@ -4734,6 +4734,30 @@
      "sha256": "7c8b82f3c8eecd6f478eb48336b25b30474f14ed4c07ae54485668de087b8217"
     }
    ]
+  },
+  {
+   "id": "dd3285_explorer2_6pos_7min_servostand",
+   "tier": "example",
+   "release": "dd3285_explorer2_6pos_7min_servostand",
+   "files": [
+    {
+     "name": "take_part01-001.flac",
+     "bytes": 25831162,
+     "sha256": "2c2e1a4e54d418b4aee1547477f863a1ecba55c2cbffeb50a604910a50009872"
+    }
+   ]
+  },
+  {
+   "id": "meteorite_daytona_6pos_7min_servostand",
+   "tier": "example",
+   "release": "meteorite_daytona_6pos_7min_servostand",
+   "files": [
+    {
+     "name": "take_part01-001.flac",
+     "bytes": 24059698,
+     "sha256": "e421407b7bac9f233af4755fc90c9fb41aa131c65dcdb37863416fdee18d5471"
+    }
+   ]
   }
  ]
 }

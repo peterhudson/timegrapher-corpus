@@ -1,0 +1,79 @@
+{
+  "watch": "Explorer 2",
+  "position": "CR",
+  "lift_deg": 59.0,
+  "bph": 28800,
+  "device": "USB PnP Sound Device, USB Audio",
+  "sample_rate": 48000,
+  "bits": 16,
+  "software": "timegrapher-app 1.2.0",
+  "calibre": "Dandong 3235",
+  "device_id": "alsa:hw:CARD=Device_2,DEV=0",
+  "first_position": "DU",
+  "started_utc": "2026-12-16T05:10:00.214Z",
+  "ended_utc": "2026-12-16T05:17:41.891Z",
+  "duration_s": 450.1,
+  "segments": [
+    "audio-001.flac"
+  ],
+  "notes": [
+    {
+      "audio_s": 80.5,
+      "utc": "2026-12-16T05:11:20.697Z",
+      "text": "position DD"
+    },
+    {
+      "audio_s": 153.7,
+      "utc": "2026-12-16T05:12:33.936Z",
+      "text": "position CD"
+    },
+    {
+      "audio_s": 227.0,
+      "utc": "2026-12-16T05:13:47.195Z",
+      "text": "position CL"
+    },
+    {
+      "audio_s": 306.2,
+      "utc": "2026-12-16T05:15:06.442Z",
+      "text": "position CU"
+    },
+    {
+      "audio_s": 379.4,
+      "utc": "2026-12-16T05:16:19.617Z",
+      "text": "position CR"
+    },
+    {
+      "audio_s": 450.1,
+      "utc": "2026-12-16T05:17:30.344Z",
+      "text": "paused"
+    }
+  ],
+  "result": {
+    "amplitude_deg": 178.37165443846942,
+    "amplitude_error_deg": 17.76128710735958,
+    "amplitude_even_deg": 172.29150441710215,
+    "amplitude_odd_deg": 183.61103268323274,
+    "beat_error_ms": 0.7825304139544516,
+    "beat_error_source": "unlock",
+    "beat_error_unlock_error_ms": 0.025093563027483123,
+    "beat_error_unlock_ms": -0.041771986090935465,
+    "beats_used": 80,
+    "bph": 28800,
+    "bph_set": 28800,
+    "caveats": [],
+    "clipped_beats": 0,
+    "clipped_fraction": 0.0,
+    "finding_beat": false,
+    "fit_waiting": false,
+    "jitter_us": 178.23415664557842,
+    "listening": null,
+    "rate_error_s_per_day": 7.743899148446738,
+    "rate_s_per_day": 59.87264697907085,
+    "snr": null,
+    "span_s": 9.993275822069847,
+    "time_s": 449.9753675106527,
+    "timing_scatter_fraction": 0.0014258732531646273,
+    "watch_heard": true,
+    "whole": true
+  }
+}
