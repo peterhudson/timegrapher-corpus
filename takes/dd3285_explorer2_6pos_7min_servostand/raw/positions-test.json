@@ -1,0 +1,73 @@
+{
+  "format": "timegrapher.positions-test/1",
+  "began_utc": "2026-12-16T05:10:00.263Z",
+  "began_unix": 1797397800.263881,
+  "watch": "Explorer 2",
+  "calibre": "Dandong 3235",
+  "bph": 28800,
+  "lift_angle_deg": 59.0,
+  "settle_s": 10.0,
+  "measure_s": 60.0,
+  "positions": [
+    {
+      "position": "DU",
+      "rate_s_per_day": -9.6569506134081,
+      "amplitude_deg": 199.98504891814082,
+      "beat_error_ms": 0.05702866070624879,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 3.4631979352763564,
+      "amplitude_se_deg": 0.9204641458262135,
+      "beat_error_se_ms": 0.00836613211351096
+    },
+    {
+      "position": "DD",
+      "rate_s_per_day": -0.54063115846823,
+      "amplitude_deg": 221.4012613457736,
+      "beat_error_ms": 0.05841517632552118,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 3.4631979352763564,
+      "amplitude_se_deg": 1.1867421804597917,
+      "beat_error_se_ms": 0.016077720355232094
+    },
+    {
+      "position": "CD",
+      "rate_s_per_day": 43.0534409361087,
+      "amplitude_deg": 181.457614292007,
+      "beat_error_ms": 0.6059567778337408,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 3.4631979352763564,
+      "amplitude_se_deg": 0.7967363055442093,
+      "beat_error_se_ms": 0.00869387873185693
+    },
+    {
+      "position": "CL",
+      "rate_s_per_day": 12.535877006988017,
+      "amplitude_deg": 163.60640259190748,
+      "beat_error_ms": 0.5167827453773502,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 3.4631979352763564,
+      "amplitude_se_deg": 1.257396763440354,
+      "beat_error_se_ms": 0.013918832738619923
+    },
+    {
+      "position": "CU",
+      "rate_s_per_day": 36.719502432621454,
+      "amplitude_deg": 178.4801103813238,
+      "beat_error_ms": 0.08850489444183463,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 3.4631979352763564,
+      "amplitude_se_deg": 2.2325668656320925,
+      "beat_error_se_ms": 0.01632929527505787
+    },
+    {
+      "position": "CR",
+      "rate_s_per_day": 52.08687855645948,
+      "amplitude_deg": 177.84453856427353,
+      "beat_error_ms": 0.05446162645814401,
+      "beat_error_source": "unlock",
+      "rate_se_s_per_day": 3.4631979352763564,
+      "amplitude_se_deg": 19.285675136612216,
+      "beat_error_se_ms": 0.010178327667226358
+    }
+  ]
+}

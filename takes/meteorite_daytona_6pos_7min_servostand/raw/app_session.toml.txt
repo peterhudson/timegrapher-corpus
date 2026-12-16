@@ -1,0 +1,62 @@
+watch = "Meteorite Daytona"
+calibre = "Dandong 4130"
+bph = 28800
+lift = 52.0
+lift_known = true
+usb_whine = "v2"
+
+[wheels]
+
+[[recording]]
+file = "."
+position = "DU"
+wind_h = 0.0
+clock = "clock.csv"
+start_s = 16.6
+end_s = 76.6
+settle_s = 0.0
+
+[[recording]]
+file = "."
+position = "DD"
+wind_h = 0.0
+clock = "clock.csv"
+start_s = 92.9
+end_s = 152.9
+settle_s = 0.0
+
+[[recording]]
+file = "."
+position = "CD"
+wind_h = 0.0
+clock = "clock.csv"
+start_s = 166.1
+end_s = 226.1
+settle_s = 0.0
+
+[[recording]]
+file = "."
+position = "CL"
+wind_h = 0.0
+clock = "clock.csv"
+start_s = 239.3
+end_s = 299.3
+settle_s = 0.0
+
+[[recording]]
+file = "."
+position = "CU"
+wind_h = 0.0
+clock = "clock.csv"
+start_s = 318.4
+end_s = 378.4
+settle_s = 0.0
+
+[[recording]]
+file = "."
+position = "CR"
+wind_h = 0.0
+clock = "clock.csv"
+start_s = 391.6
+end_s = 451.6
+settle_s = 0.0
