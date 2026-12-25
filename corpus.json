@@ -2626,6 +2626,23 @@
    ]
   },
   {
+   "id": "reverso21600_DU_rundown_110s",
+   "tier": "smoke",
+   "release": "reverso21600_DU_rundown_110s",
+   "files": [
+    {
+     "name": "take_part01-001.flac",
+     "bytes": 1404009,
+     "sha256": "0589bb1b58c6c95c4b9b96c728283c03fd43d2ed9890fd7caad709f6a4fc4014"
+    },
+    {
+     "name": "take_part02-001.flac",
+     "bytes": 3589640,
+     "sha256": "290ff5c963d8a460ab281d8a045ab61bd6198c027d6e6ab4b563f3d14ba2863d"
+    }
+   ]
+  },
+  {
    "id": "silence_empty_stand",
    "tier": "smoke",
    "release": "silence_empty_stand",
